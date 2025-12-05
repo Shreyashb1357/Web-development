@@ -1,0 +1,7 @@
+<script>
+    let promiseObject = new Promise((res , rej)=> {
+        res({msg:'api called', status: 200})
+        rej({msg:'api failed', status: 401})
+    });
+    console.log(promiseObject);
+</script>
